@@ -1,0 +1,4 @@
+rootProject.name = 'content-automation'
+include 'common-lib'
+include 'kafka-config'
+include 'storage-config'
